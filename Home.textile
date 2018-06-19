@@ -1,3 +1,4 @@
+<pre><code>
 "use strict";
 var $ = function(id) { return document.getElementById(id); };
 var getRandomNumber = function(max) {
@@ -55,7 +56,4 @@ $("clear").onclick = clearFields;
 $("num").focus();
 };
 
---------------------------------------------------------------------------------------------------------------------------------------------------------------+
-***
-+
-***
+</code></pre>
